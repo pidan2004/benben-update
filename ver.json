@@ -1,7 +1,5 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/pidan2004/benben-update/releases/download/v1.0.0/BenbenAutoAssistant.exe",
-  "notes": "首个支持自动更新的版本：\n1. 启动后自动检查新版本，右上角新增「检查更新」按钮，支持一键下载并自动替换重启\n2. 后台全新排版：登录/注册/主界面文字对齐，支持关闭窗口后后台运行\n3. 新增后台管理软件（邀请码、账号、黑名单）与手机版",
-  "sha256": "661dd19e8a0b6a9abfa98028c8611498dc1f41d392152afd95bf354e21ca982a",
-  "size": 28728216
+  "version": "1.0.1",
+  "url": "https://wwbpt.lanzouw.com/iIfzm4kotcyj|duzi",
+  "notes": "歪比巴卜"
 }
